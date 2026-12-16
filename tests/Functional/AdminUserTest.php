@@ -283,6 +283,9 @@ class AdminUserTest extends WebTestCase
         $this->assertEquals(200, $client->getResponse()->getStatusCode());
         $gridProperties = $this->getGridProperties($crawler, 'user');
         $this->assertSame(2002, $gridProperties['count']['nb']);
+        $this->assertSame(['default'], array_keys($gridProperties['display']));
+        // The id depends on the grids already displayed by the other tests.
+        $this->defaultGrid = $gridProperties['display']['default']['id'];
         $this->assertSame(['default' => ['id' => $this->defaultGrid, 'selected' => true]], $gridProperties['display']);
         $expectedColumns = [
             'id',
