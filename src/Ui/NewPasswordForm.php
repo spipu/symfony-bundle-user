@@ -16,7 +16,7 @@ namespace Spipu\UserBundle\Ui;
 use DateTime;
 use Exception;
 use Spipu\UserBundle\Entity\UserInterface;
-use Spipu\UiBundle\Entity\EntityInterface;
+use Spipu\CoreBundle\Entity\EntityInterface;
 use Spipu\UiBundle\Entity\Form\Field;
 use Spipu\UiBundle\Entity\Form\FieldSet;
 use Spipu\UiBundle\Entity\Form\Form;

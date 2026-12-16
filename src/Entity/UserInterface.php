@@ -14,8 +14,8 @@ declare(strict_types=1);
 namespace Spipu\UserBundle\Entity;
 
 use DateTimeInterface;
-use Spipu\UiBundle\Entity\EntityInterface;
-use Spipu\UiBundle\Entity\TimestampableInterface;
+use Spipu\CoreBundle\Entity\EntityInterface;
+use Spipu\CoreBundle\Entity\TimestampableInterface;
 use Symfony\Component\Security\Core\User\UserInterface as BaseUserInterface;
 use Symfony\Component\Security\Core\User\PasswordAuthenticatedUserInterface;
 

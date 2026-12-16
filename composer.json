@@ -14,8 +14,9 @@
         "doctrine/dbal": "~4.5.0",
         "doctrine/orm": "~3.7.0",
         "symfony/framework-bundle": "^7.4",
-        "spipu/ui-bundle": "^5.0",
-        "spipu/configuration-bundle": "^5.0"
+        "spipu/core-bundle": "^5.3",
+        "spipu/ui-bundle": "^5.3",
+        "spipu/configuration-bundle": "^5.3"
     },
     "autoload": {
         "psr-4": {

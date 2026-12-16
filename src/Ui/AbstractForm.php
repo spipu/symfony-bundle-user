@@ -14,7 +14,7 @@ declare(strict_types=1);
 namespace Spipu\UserBundle\Ui;
 
 use Spipu\UiBundle\Entity\Form\Form;
-use Spipu\UiBundle\Entity\EntityInterface;
+use Spipu\CoreBundle\Entity\EntityInterface;
 use Spipu\UiBundle\Service\Ui\Definition\EntityDefinitionInterface;
 use Spipu\UserBundle\Service\ModuleConfigurationInterface;
 use Symfony\Component\Form\FormInterface;
